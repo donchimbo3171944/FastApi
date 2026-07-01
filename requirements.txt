@@ -1,0 +1,6 @@
+.env
+guia.txt
+guia(1).txt
+__pycache__
+*.py[cod]
+*$py.class
